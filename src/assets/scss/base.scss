@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: all .3s;
+}
+
+body {
+
+  &.sans-serif {
+    font-family: "inter";
+  }
+
+  &.serif {
+    font-family: "Lora";
+  }
+
+  &.mono {
+    font-family: "Inconsolata";
+  }
+}
+
+.container {
+  max-width: 817px;
+  width: 100%;
+  padding: 0 40px;
+  margin: 0 auto;
+}
+
+button, input {
+  border: none;
+  background: none;
+  outline: none;
+  font-family: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img, button, a {
+  user-select: none;
+}
+
+ul {
+  list-style: none;
+}
