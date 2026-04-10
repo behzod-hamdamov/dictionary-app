@@ -1,18 +1,29 @@
-import "./PartOfSpeech.scss"
+import "./PartOfSpeech.scss";
 
-import { Definition } from "./"
+import { Definition, SemanticRel } from "./";
 
-import { memo } from "react"
+import { memo } from "react";
 
-export const PartOfSpeech = memo(({meaning}: any) => {
-  console.log(meaning);
+export const PartOfSpeech = memo(({ meaning }: any) => {
   return (
     <div className="part-of-speech">
       <div className="part-of-speech-header">
-        <h5><i>{meaning.partOfSpeech}</i></h5>
+        <h5>
+          <i>{meaning.partOfSpeech}</i>
+        </h5>
         <span></span>
       </div>
       <Definition definitions={meaning.definitions} />
+      {!meaning.synonyms.length ? (
+        ""
+      ) : (
+        <SemanticRel semantic={meaning.synonyms} semanticName="Synonyms" />
+      )}
+      {!meaning.antonyms.length ? (
+        ""
+      ) : (
+        <SemanticRel semantic={meaning.antonyms} semanticName="Antonyms" />
+      )}
     </div>
-  )
-})
+  );
+});

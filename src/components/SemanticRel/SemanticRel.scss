@@ -1,0 +1,32 @@
+.semantic-relationship {
+  display: flex;
+  gap: 22px;
+
+  h4 {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 29px;
+    color: rgba(117, 117, 117, 1);
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    gap: 12px;
+
+    li {
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 29px;
+
+      span {
+        color: rgba(117, 117, 117, 1);
+      }
+
+      span.text {
+        color: rgba(164, 69, 237, 1);
+      }
+    }
+  }
+}
