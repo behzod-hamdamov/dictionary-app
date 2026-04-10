@@ -2,7 +2,7 @@ import "./Header.scss"
 
 import logoIcon from "../../assets/icons/logo-icon.svg"
 
-import { FontSelect } from "../FontSelect/FontSelect"
+import { FontSelect, ModeToggle } from "./"
 
 export function Header() {
   return (
@@ -11,6 +11,8 @@ export function Header() {
         <img src={logoIcon} alt="logo" />
         <div className="options">
           <FontSelect />
+          <span></span>
+          <ModeToggle />
         </div>
       </div>
     </header>

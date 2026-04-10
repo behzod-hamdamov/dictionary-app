@@ -4,7 +4,7 @@ import "./FontSelect.scss"
 
 import downArrowIcon from "../../assets/icons/down-arrow-icon.svg"
 
-export const FontSelect = memo(() =>  {
+export const FontSelect = () =>  {
   interface IFontType {fontName: string, fontFamily: string}
 
   const [dropdownActive, setDropdownActive] = useState<boolean>(false)
@@ -38,4 +38,4 @@ export const FontSelect = memo(() =>  {
       </ul>
     </div>
   )
-})
+}

@@ -20,6 +20,10 @@ body {
   &.mono {
     font-family: "Inconsolata";
   }
+
+  #root {
+    min-height: 100vh;
+  }
 }
 
 .container {

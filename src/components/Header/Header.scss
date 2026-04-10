@@ -7,5 +7,17 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
+
+    .options {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+
+      span {
+        height: 32px;
+        width: 1px;
+        background-color: #E9E9E9;
+      }
+    }
   }
 }

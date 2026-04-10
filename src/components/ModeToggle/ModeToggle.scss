@@ -1,0 +1,29 @@
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  input {
+    display: none;
+
+    &:checked+label {
+      justify-content: end;
+    }
+  }
+
+  label {
+    width: 40px;
+    padding: 3px;
+    background-color: #757575;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+
+    .inner {
+      width: 14px;
+      height: 14px;
+      border-radius: 100%;
+      background-color: white;
+    }
+  }
+}
