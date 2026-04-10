@@ -10,9 +10,11 @@ export const FontSelect = () => {
     fontFamily: string;
   }
 
-  const localFont: IFontType | null = JSON.parse(
-    localStorage.getItem("localFont") || "null"
-  );
+  const storedFont = localStorage.getItem("localFont");
+  const localFont: IFontType | null = storedFont
+    ? JSON.parse(storedFont)
+    : null;
+  
   const defaultFont: IFontType = {
     fontName: "Sans Serif",
     fontFamily: "sans-serif",
