@@ -1,0 +1,155 @@
+@media (max-width: 560px) {
+  body {
+    .font-select {
+      gap: 16px;
+
+      h5 {
+        font-size: 14px;
+      }
+
+      ul {
+        width: 140px;
+        padding: 16px;
+        gap: 8px;
+
+        li {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .main-search {
+      input {
+        padding: 14px 24px;
+        font-size: 16px;
+        line-height: 19px;
+        padding-right: 48px;
+      }
+
+      img {
+        top: 16px;
+        right: 16px;
+      }
+
+      span {
+        font-size: 16px;
+      }
+    }
+
+    header {
+      padding: 24px 0;
+    }
+
+    main {
+      padding-bottom: 84px;
+      
+      .container {
+        gap: 24px;
+      }
+    }
+
+    .phonetics {
+      .title {
+        h1 {
+          font-size: 32px;
+          line-height: 39px;
+        }
+
+        h3 {
+          font-size: 18px;
+          line-height: 24px;
+        }
+      }
+
+      .btns {
+        margin-top: 10px;
+
+        button {
+          width: 48px;
+          height: 48px;
+
+          svg {
+            width: 13px;
+            height: 13px;
+          }
+        }
+      }
+    }
+
+    .description {
+      gap: 32px;
+    }
+
+    .part-of-speech-header {
+      gap: 16px;
+
+      h5 {
+        font-size: 18px;
+        line-height: 22px;
+      }
+    }
+
+    .part-of-speech {
+      gap: 32px;
+    }
+
+    .definition {
+      gap: 17px;
+
+      h4 {
+        font-size: 16px;
+        line-height: 19px;
+      }
+
+      ul {
+        padding: 0;
+
+        li {
+          gap: 13px;
+
+          h5 {
+            font-size: 15px;
+            line-height: 24px;
+          }
+
+          span.example {
+            font-size: 15px;
+            line-height: 24px;
+          }
+        }
+      }
+    }
+
+    .semantic-relationship {
+      gap: 24px;
+
+      h4 {
+        font-size: 16px;
+        line-height: 19px;
+      }
+
+      ul {
+        li {
+          font-size: 16px;
+          line-height: 19px;
+        }
+      }
+    }
+
+    .source-url {
+      flex-wrap: wrap;
+      gap: 8px;
+
+      h5 {
+        width: 100%;
+        flex-grow: 1;
+        font-size: 14px;
+        line-height: 17px;
+      }
+    }
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+}
