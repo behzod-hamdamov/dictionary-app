@@ -1,4 +1,8 @@
-.noun {
+.part-of-speech {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
   &-header {
     display: flex;
     align-items: center;
