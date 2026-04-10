@@ -1,0 +1,49 @@
+.phonetics {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+
+  .title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    h1 {
+      font-weight: 700;
+      font-size: 64px;
+      line-height: 82px;
+      color: #2d2d2d;
+    }
+
+    h3 {
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 29px;
+      color: #a445ed;
+    }
+  }
+
+  .btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    margin-top: 22px;
+    gap: 24px;
+
+    button {
+      width: 75px;
+      height: 75px;
+      background-color: rgba(164, 69, 237, .25);
+      border-radius: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 2px solid transparent;
+
+      &.disabled {
+        background-color: rgba(255, 0, 0, 0.534);
+        border-color: rgba(164, 69, 237, .25);
+      }
+    }
+  }
+}
