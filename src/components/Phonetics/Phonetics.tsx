@@ -2,16 +2,19 @@ import "./Phonetics.scss";
 
 import { useMemo, useCallback, memo } from "react";
 
-export const Phonetics = memo(({ fetchData }: any) => {
+export const Phonetics = memo(({ fetchData }: {fetchData: any}) => {
   const audioObjects = useMemo(() => {
-    return fetchData.phonetics.map((url: any) => {
-      return url.audio && new Audio(url.audio);
-    });
-  }, [fetchData]);
+    return fetchData.phonetics.map((item: any) =>
+      item.audio ? new Audio(item.audio) : null
+    );
+  }, [fetchData.phonetics]);
 
-  const handlePlay = useCallback((index: any): void => {
-    audioObjects[index].play();
-  }, [fetchData]);
+  const handlePlay = useCallback(
+    (index: number): void => {
+      audioObjects[index]?.play();
+    },
+    [audioObjects]
+  );
 
   return (
     <div className="phonetics">
@@ -22,9 +25,7 @@ export const Phonetics = memo(({ fetchData }: any) => {
       <div className="btns">
         {fetchData.phonetics.map((btn: any, index: number) => (
           <button
-            onClick={() => {
-              btn.audio ? handlePlay(index) : "";
-            }}
+            onClick={() => btn.audio && handlePlay(index)}
             className={btn.audio ? "" : "disabled"}
             key={index}
           >
@@ -47,4 +48,4 @@ export const Phonetics = memo(({ fetchData }: any) => {
       </div>
     </div>
   );
-})
+});
