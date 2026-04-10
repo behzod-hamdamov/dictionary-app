@@ -10,8 +10,9 @@ export const Phonetics = memo(({ fetchData }: any) => {
   }, [fetchData]);
 
   const handlePlay = useCallback((index: number): void => {
+    console.log(index);
     audioObjects[index].play();
-  }, []);
+  }, [fetchData]);
 
   return (
     <div className="phonetics">
