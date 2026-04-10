@@ -1,0 +1,44 @@
+.main-search {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .input {
+    position: relative;
+  }
+
+  input {
+    width: 100%;
+    padding: 20px 24px;
+    padding-right: 65px;
+    color: #2d2d2d;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    background-color: #f4f4f4;
+    border-radius: 16px;
+    caret-color: #a445ed;
+    border: 1px solid transparent;
+
+    &:focus {
+      border-color: #a445ed;
+    }
+
+    &.error {
+      border-color: #ff5252;
+    }
+  }
+
+  img {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+  }
+
+  span {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #ff5252;
+  }
+}

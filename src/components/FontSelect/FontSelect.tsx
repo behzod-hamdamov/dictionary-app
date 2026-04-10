@@ -1,4 +1,4 @@
-import React, { memo, useCallback, useEffect, useState } from "react"
+import React, { useCallback, useEffect, useState } from "react"
 
 import "./FontSelect.scss"
 
