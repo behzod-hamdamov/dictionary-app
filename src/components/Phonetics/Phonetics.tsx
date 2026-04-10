@@ -3,14 +3,13 @@ import "./Phonetics.scss";
 import { useMemo, useCallback, memo } from "react";
 
 export const Phonetics = memo(({ fetchData }: any) => {
-  const audioObjects = useMemo((): object => {
-    return fetchData.phonetics.map((url: any): object => {
+  const audioObjects = useMemo(() => {
+    return fetchData.phonetics.map((url: any) => {
       return url.audio && new Audio(url.audio);
     });
   }, [fetchData]);
 
-  const handlePlay = useCallback((index: number): void => {
-    console.log(index);
+  const handlePlay = useCallback((index: any): void => {
     audioObjects[index].play();
   }, [fetchData]);
 

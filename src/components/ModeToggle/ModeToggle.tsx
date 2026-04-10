@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import "./ModeToggle.scss"
 
 export const ModeToggle = () => {
-  const localMode: undefined | string = localStorage.getItem("localMode")
+  const localMode: any = localStorage.getItem("localMode")
   const [darkMode, setDarkMode] = useState<boolean>(Boolean(localMode))
 
   const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {

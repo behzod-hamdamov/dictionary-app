@@ -5,7 +5,7 @@ import { useState } from "react"
 import {MainSearch, Description} from "./"
 
 export const Main = () => {
-  const [fetchData, setFetchData] = useState<object>(null)
+  const [fetchData, setFetchData] = useState(null)
 
   return (
     <main>

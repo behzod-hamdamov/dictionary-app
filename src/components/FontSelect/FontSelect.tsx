@@ -7,11 +7,11 @@ import downArrowIcon from "../../assets/icons/down-arrow-icon.svg"
 export const FontSelect = () =>  {
   interface IFontType {fontName: string, fontFamily: string}
 
-  const localFont: IFontType = JSON.parse(localStorage.getItem("localFont"))
+  const localFont: any = JSON.parse(localStorage.getItem("localFont"))
   const defaultFont: IFontType = {fontName: "Sans Serif", fontFamily: "sans-serif"}
 
   const [dropdownActive, setDropdownActive] = useState<boolean>(false)
-  const [fontType, setFontType] = useState<IFontType>(localFont || defaultFont)
+  const [fontType, setFontType] = useState(localFont || defaultFont)
 
   const handleDropdown = useCallback((e: React.MouseEvent<HTMLDivElement>): void => {
     e.stopPropagation()
