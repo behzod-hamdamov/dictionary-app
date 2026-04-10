@@ -1,6 +1,8 @@
+import "./Main.scss"
+
 import { useState } from "react"
 
-import {MainSearch} from "./"
+import {MainSearch, Description} from "./"
 
 export const Main = () => {
   const [fetchData, setFetchData] = useState<object>(null)
@@ -9,6 +11,7 @@ export const Main = () => {
     <main>
       <div className="container">
         <MainSearch setFetchData={setFetchData} />
+        {fetchData && <Description fetchData={fetchData} />}
       </div>
     </main>
   )
